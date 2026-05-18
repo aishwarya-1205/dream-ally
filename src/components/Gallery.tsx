@@ -1,18 +1,11 @@
 import { motion } from "framer-motion";
-import karate from "@/assets/gallery-karate.jpg";
-import yoga from "@/assets/gallery-yoga.jpg";
-import guitar from "@/assets/gallery-guitar.jpg";
-import sketch from "@/assets/gallery-sketch.jpg";
-import craft from "@/assets/gallery-craft.jpg";
-import tabla from "@/assets/gallery-tabla.jpg";
-
 const items = [
-  { src: karate, caption: "Little Black Belts", color: "bg-coral" },
-  { src: yoga, caption: "Calm Little Yogis", color: "bg-mint" },
-  { src: guitar, caption: "First Strums", color: "bg-bubble" },
-  { src: sketch, caption: "Creative Minds in Action", color: "bg-sunny" },
-  { src: craft, caption: "Fun Beyond Learning", color: "bg-sky" },
-  { src: tabla, caption: "Rhythm Stars", color: "bg-grape" },
+  { src: "/gallery/image1.png", caption: "Calm Little Yogis", color: "bg-mint" },
+  { src: "/gallery/image2.png", caption: "Creative Minds in Action", color: "bg-sunny" },
+  { src: "/gallery/image3.png", caption: "Little Achievers", color: "bg-coral" },
+  { src: "/gallery/image4.jpg", caption: "Martial Arts Stars", color: "bg-sky" },
+  { src: "/gallery/image5.jpg", caption: "Musical Maestros", color: "bg-bubble" },
+  { src: "/gallery/image6.png", caption: "Colorful Expressions", color: "bg-grape" },
 ];
 
 export function Gallery() {

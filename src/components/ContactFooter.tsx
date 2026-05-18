@@ -152,7 +152,7 @@ export function ContactFooter() {
 
         <div className="mx-auto max-w-7xl px-4 grid md:grid-cols-3 gap-10">
           <div>
-            <img src="/logo.svg" alt="Dream Ally" className="h-14 bg-white rounded-2xl p-1.5" />
+            <img src="/logo.svg" alt="Dream Ally" className="h-14 drop-shadow-md" />
             <p className="mt-4 text-background/70 max-w-xs">
               A magical creative learning space in Patna — where every child is an artist.
             </p>
