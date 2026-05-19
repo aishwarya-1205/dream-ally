@@ -2,7 +2,7 @@ import React from "react";
 import ReactDOM from "react-dom/client";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import Index from "./routes/Index";
+import Index from "./routes/index";
 import "./styles.css";
 
 const queryClient = new QueryClient();
